@@ -1,0 +1,18 @@
+[05-Jan-2023 13:51:56 UTC] PHP Parse error:  syntax error, unexpected end of file in /home/arandyw4isyt5/public_html/ajax.php on line 69
+[06-Jan-2023 04:52:27 UTC] PHP Parse error:  syntax error, unexpected 'error' (T_STRING), expecting ')' in /home/arandyw4isyt5/public_html/ajax.php on line 65
+[06-Jan-2023 04:52:27 UTC] PHP Parse error:  syntax error, unexpected 'error' (T_STRING), expecting ')' in /home/arandyw4isyt5/public_html/ajax.php on line 65
+[06-Jan-2023 04:53:00 UTC] PHP Parse error:  syntax error, unexpected 'error' (T_STRING), expecting ')' in /home/arandyw4isyt5/public_html/ajax.php on line 65
+[07-Jan-2023 14:42:12 UTC] PHP Notice:  Undefined index: card_type in /home2/tsukientetnet/public_html/ajax.php on line 27
+[07-Jan-2023 14:42:12 UTC] PHP Notice:  Undefined index: card_amount in /home2/tsukientetnet/public_html/ajax.php on line 28
+[07-Jan-2023 14:42:12 UTC] PHP Notice:  Undefined index: serial in /home2/tsukientetnet/public_html/ajax.php on line 29
+[07-Jan-2023 14:42:12 UTC] PHP Notice:  Undefined index: pin in /home2/tsukientetnet/public_html/ajax.php on line 30
+[24-Jan-2023 05:58:33 UTC] PHP Notice:  Trying to get property 'status' of non-object in /home2/tsukientetnet/nhanquatet.net/ajax.php on line 61
+[16-Feb-2026 07:27:04 UTC] PHP Fatal error:  Uncaught Error: Cannot use object of type stdClass as array in /home/tbaoqucom/baogame.online/ajax.php:61
+Stack trace:
+#0 {main}
+  thrown in /home/tbaoqucom/baogame.online/ajax.php on line 61
+[16-Feb-2026 07:31:12 UTC] PHP Fatal error:  Uncaught Error: Cannot use object of type stdClass as array in /home/tbaoqucom/baogame.online/ajax.php:61
+Stack trace:
+#0 {main}
+  thrown in /home/tbaoqucom/baogame.online/ajax.php on line 61
+[16-Feb-2026 07:46:43 UTC] PHP Parse error:  syntax error, unexpected end of file in /home/tbaoqucom/baogame.online/ajax.php on line 78
